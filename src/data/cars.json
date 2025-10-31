@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "Audi Q8",
+    "image": "./src/assets/images/cars/car-1.png",
+    "rating": 4.96,
+    "reviews": 572,
+    "location": "Manchester, England",
+    "mileage": "25,100 miles",
+    "transmission": "Automatic",
+    "fuel": "Diesel",
+    "capacity": "5 seats",
+    "price": "146.80"
+  },
+  {
+    "id": 2,
+    "name": "Audi e-tron",
+    "image": "./src/assets/images/cars/car-2.png",
+    "rating": 4.92,
+    "reviews": 480,
+    "location": "London, England",
+    "mileage": "15,000 miles",
+    "transmission": "Automatic",
+    "fuel": "Electric",
+    "capacity": "5 seats",
+    "price": "175.40"
+  },
+  {
+    "id": 3,
+    "name": "Toyota Camry",
+    "image": "./src/assets/images/cars/hero-car-3.png",
+    "rating": 4.88,
+    "reviews": 320,
+    "location": "Liverpool, England",
+    "mileage": "30,500 miles",
+    "transmission": "Automatic",
+    "fuel": "Petrol",
+    "capacity": "5 seats",
+    "price": "135.00"
+  },
+  {
+    "id": 4,
+    "name": "Ford Explorer",
+    "image": "./src/assets/images/cars/car-4.png",
+    "rating": 4.90,
+    "reviews": 610,
+    "location": "Manchester, England",
+    "mileage": "12,200 miles",
+    "transmission": "Automatic",
+    "fuel": "Diesel",
+    "capacity": "7 seats",
+    "price": "180.20"
+  },
+  {
+    "id": 5,
+    "name": "Mercedes-Benz Silver",
+    "image": "./src/assets/images/cars/hero-car-2.png",
+    "rating": 4.95,
+    "reviews": 550,
+    "location": "London, England",
+    "mileage": "22,000 miles",
+    "transmission": "Automatic",
+    "fuel": "Diesel",
+    "capacity": "5 seats",
+    "price": "150.00"
+  },
+  {
+    "id": 6,
+    "name": "Mercedes-Benz ML",
+    "image": "./src/assets/images/cars/car-3.png",
+    "rating": 4.85,
+    "reviews": 415,
+    "location": "Manchester, England",
+    "mileage": "45,100 miles",
+    "transmission": "Automatic",
+    "fuel": "Diesel",
+    "capacity": "5 seats",
+    "price": "160.00"
+  }
+]

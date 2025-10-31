@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "How do I make a reservation on your website?",
+    "answer": "Provide a step-by-step guide on how users can browse and book travel services on your platform. Include information on searching for destinations, selecting dates, choosing accommodation, and completing the booking process. Mention any special features or tools that can help users find the best deals."
+  },
+  {
+    "id": 2,
+    "question": "What documents do I need for my trip, and how do I obtain them?",
+    "answer": "Detail the essential documents required for various types of travel (e.g., passport, visa, driver's license, international driving permit, health certificates). Explain how users can apply for or obtain these documents, including links to relevant government websites or service providers."
+  },
+  {
+    "id": 3,
+    "question": "In the event that I need to modify or cancel my reservation, what are the policies in place?",
+    "answer": "Clarify your modification and cancellation policies for different services (e.g., flights, hotels, car rentals, tours). Include information on deadlines, potential fees, refund processes, and how to initiate a change or cancellation through your platform."
+  },
+  {
+    "id": 4,
+    "question": "Can you specify the types of credit/debit cards, digital wallets, or other online payment methods accepted?",
+    "answer": "List all accepted payment methods, including major credit/debit cards (Visa, Mastercard, Amex), digital wallets (PayPal, Apple Pay, Google Pay), and any other online payment options. Mention any currency conversion fees or security measures in place."
+  },
+  {
+    "id": 5,
+    "question": "What are the working hours, and what can I expect in terms of response times?",
+    "answer": "Clearly state your customer support's operating hours, including time zones. Provide expected response times for different contact methods (e.g., live chat, email, phone calls) and offer guidance on urgent situations."
+  }
+]

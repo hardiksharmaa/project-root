@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "The best booking system",
+    "comment": "I've been using the hotel booking system for several years now, and it's become my go-to platform for planning my trips. The interface is user-friendly, and I appreciate the detailed information and real-time availability of hotels.",
+    "name": "Sara Mohamed",
+    "location": "Jakarta",
+    "rating": 5,
+    "avatar": "./src/assets/images/avatar-sara.png"
+  },
+  {
+    "id": 2,
+    "title": "The best booking system",
+    "comment": "I've been using the hotel booking system for several years now, and it's become my go-to platform for planning my trips. The interface is user-friendly, and I appreciate the detailed information and real-time availability of hotels.",
+    "name": "Atend John",
+    "location": "California",
+    "rating": 5,
+    "avatar": "./src/assets/images/avatar-atend.png"
+  },
+  {
+    "id": 3,
+    "title": "The best booking system",
+    "comment": "I've been using the hotel booking system for several years now, and it's become my go-to platform for planning my trips. The interface is user-friendly, and I appreciate the detailed information and real-time availability of hotels.",
+    "name": "Sara Mohamed",
+    "location": "Jakarta",
+    "rating": 5,
+    "avatar": "./src/assets/images/avatar-sara.png"
+  },
+  {
+    "id": 4,
+    "title": "The best booking system",
+    "comment": "I've been using the hotel booking system for several years now, and it's become my go-to platform for planning my trips. The interface is user-friendly, and I appreciate the detailed information and real-time availability of hotels.",
+    "name": "Atend John",
+    "location": "California",
+    "rating": 5,
+    "avatar": "./src/assets/images/avatar-atend.png"
+  }
+]
