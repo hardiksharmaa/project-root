@@ -1,27 +1,27 @@
 [
   {
     "id": 1,
-    "question": "How do I make a reservation on your website?",
-    "answer": "Provide a step-by-step guide on how users can browse and book travel services on your platform. Include information on searching for destinations, selecting dates, choosing accommodation, and completing the booking process. Mention any special features or tools that can help users find the best deals."
+    "question": "How do I book a car on your website?",
+    "answer": "Booking is simple! 1. Enter your pickup location, dates, and times on our homepage. 2. Browse the available vehicles and use filters (like car type, price, or transmission) to find your perfect match. 3. Select your car, add any extras (like GPS or a child seat), and proceed to checkout. 4. Fill in your driver details and payment information. You'll receive a confirmation email instantly."
   },
   {
     "id": 2,
-    "question": "What documents do I need for my trip, and how do I obtain them?",
-    "answer": "Detail the essential documents required for various types of travel (e.g., passport, visa, driver's license, international driving permit, health certificates). Explain how users can apply for or obtain these documents, including links to relevant government websites or service providers."
+    "question": "What documents do I need to rent a car?",
+    "answer": "To pick up your rental, you will need: 1. A valid driver's license (held for at least 12 months). 2. A valid credit card in the main driver's name to hold the security deposit. 3. A form of photo ID, such as a passport. 4. Your booking confirmation voucher (a digital copy on your phone is fine). If your license is not in the Roman alphabet (e.g., Arabic, Cyrillic), an International Driving Permit (IDP) is also required."
   },
   {
     "id": 3,
-    "question": "In the event that I need to modify or cancel my reservation, what are the policies in place?",
-    "answer": "Clarify your modification and cancellation policies for different services (e.g., flights, hotels, car rentals, tours). Include information on deadlines, potential fees, refund processes, and how to initiate a change or cancellation through your platform."
+    "question": "What is your cancellation or modification policy?",
+    "answer": "We understand plans can change. You can cancel your booking for free up to 48 hours before your scheduled pickup time. Cancellations made within 48 hours of pickup may be subject to a fee. Modifications (like changing dates or car type) are possible, subject to availability and any price difference. You can manage your reservation directly from the 'My Bookings' link in your confirmation email."
   },
   {
     "id": 4,
-    "question": "Can you specify the types of credit/debit cards, digital wallets, or other online payment methods accepted?",
-    "answer": "List all accepted payment methods, including major credit/debit cards (Visa, Mastercard, Amex), digital wallets (PayPal, Apple Pay, Google Pay), and any other online payment options. Mention any currency conversion fees or security measures in place."
+    "question": "What payment methods do you accept?",
+    "answer": "For online booking, we accept all major credit cards (Visa, Mastercard, American Express) and most debit cards. Please note: At the pickup counter, you will need a physical credit card in the main driver's name to hold the security deposit. Debit cards and digital wallets (like Apple Pay) are generally not accepted for the deposit."
   },
   {
     "id": 5,
-    "question": "What are the working hours, and what can I expect in terms of response times?",
-    "answer": "Clearly state your customer support's operating hours, including time zones. Provide expected response times for different contact methods (e.g., live chat, email, phone calls) and offer guidance on urgent situations."
+    "question": "What if I have a breakdown or emergency?",
+    "answer": "All our rentals include 24/7 roadside assistance. You will find the emergency contact number in your rental agreement and on the documentation provided when you pick up the car. For any other non-urgent support, our customer service team is available 24/7 via our 'Support Center' chat and email."
   }
 ]
